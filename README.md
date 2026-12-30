@@ -1,3 +1,11 @@
+#  [!WARNING] ARCHIVED: [The C++ REST SDK]
+
+This repository is no longer maintained and has been archived. 
+
+- **Support**: No further issues or pull requests will be reviewed. You are free to fork this project if you wish to continue development independently.
+- **Alternatives**: Depending on your usage scenarios, alternatives to the C++ REST SDK include [libcurl](https://github.com/curl/curl) or [Boost beast](https://github.com/boostorg/beast). 
+
+
 ## Welcome!
 
 The C++ REST SDK is a Microsoft project for cloud-based client-server communication in native code using a modern asynchronous C++ API design. This project aims to help C++ developers connect to and interact with services.  
@@ -59,7 +67,7 @@ target_link_libraries(main PRIVATE cpprestsdk::cpprest)
 
 Is there a feature missing that you'd like to see, or found a bug that you have a fix for? Or do you have an idea or just interest in helping out in building the library? Let us know and we'd love to work with you. For a good starting point on where we are headed and feature ideas, take a look at our [requested features and bugs](https://github.com/Microsoft/cpprestsdk/issues).  
 
-Big or small we'd like to take your [contributions](https://github.com/Microsoft/cpprestsdk/wiki/Make-a-contribution-and-report-issues) back to help improve the C++ Rest SDK for everyone. If interested contact us askcasablanca at Microsoft dot com.  
+Big or small we'd like to take your [contributions](https://github.com/Microsoft/cpprestsdk/wiki/Make-a-contribution-and-report-issues) back to help improve the C++ Rest SDK for everyone.
 
 ## Having Trouble?
 
